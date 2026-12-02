@@ -32,7 +32,7 @@ class BarData {
       turnover = _getDoubleFromMap(json, ['Turnover', 'amount']);
 
   static int getTimestamp(Map<String, dynamic> json) {
-    var timestamp = json['Timestamp'];
+    var timestamp = json['Timestamp'] ?? json['timestamp'];
     if (timestamp is int) {
       return timestamp;
     }
