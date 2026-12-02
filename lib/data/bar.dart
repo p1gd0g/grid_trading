@@ -15,6 +15,16 @@ class BarData {
 
   final double? turnover; // 成交额
 
+  BarData({
+    required this.timestamp,
+    required this.open,
+    required this.close,
+    required this.low,
+    required this.high,
+    required this.volume,
+    required this.turnover,
+  });
+
   DateTime get dt {
     _dt ??= DateTime.fromMillisecondsSinceEpoch(timestamp * 1000);
     return _dt!;

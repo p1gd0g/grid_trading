@@ -1,3 +1,7 @@
+## 0.0.20
+
+improve `BarData`.
+
 ## 0.0.19
 
 support `timestamp`.

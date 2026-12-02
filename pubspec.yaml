@@ -1,6 +1,6 @@
 name: grid_trading
 description: "Calculator for grid trading strategy"
-version: 0.0.19
+version: 0.0.20
 homepage: https://github.com/p1gd0g/grid_trading
 
 environment:
